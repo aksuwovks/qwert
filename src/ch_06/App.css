@@ -1,0 +1,17 @@
+
+body {
+    padding: 20px;
+}
+
+.App {
+    margin : 0 auto;
+    width : 300px;
+}
+
+.App > div {
+    background-color: lightgray;
+    padding : 5px;
+    margin : 5px 5px 5px 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}

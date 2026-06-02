@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "isDone": false,
+      "content": "ㄱㄷ",
+      "createdDate": 1780376288099,
+      "id": "8ld87MIp8E0"
+    },
+    {
+      "isDone": true,
+      "content": "ㅇㅇ",
+      "createdDate": 1780376296822,
+      "id": "_HrOdFI0Ij4"
+    },
+    {
+      "isDone": false,
+      "content": "ㅁㄴㅇㄹ",
+      "createdDate": 1780378145036,
+      "id": "Rp-39ntkeT4"
+    },
+    {
+      "isDone": false,
+      "content": "ㅂㅂㅂㅂㅂ",
+      "createdDate": 1780378146659,
+      "id": "6bfvEQQTgG4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
